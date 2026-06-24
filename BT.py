@@ -45,14 +45,14 @@ def make_bt():
 
     check_battery = Condition("check_battery")
     open_gripper = Action("open_gripper")
-    appraoch_object = Action("approach_object")
+    approach_object = Action("approach_object")
     close_gripper = Action("close_gripper")
 
     root.add_children(
         [
             check_battery,
             open_gripper,
-            appraoch_object,
+            approach_object,
             close_gripper
         ]
     )
